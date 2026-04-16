@@ -2,6 +2,12 @@
 
 > 複雑な手続きや操作を、インタラクティブなチュートリアルで案内するノーコードツール
 
+## 受賞
+
+**学科ハッカソン 優秀賞受賞**
+
+本プロジェクトは学科主催のハッカソンにおいて優秀賞を受賞しました。
+
 [![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38bdf8)](https://tailwindcss.com/)
